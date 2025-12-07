@@ -1,0 +1,29 @@
+[
+    {
+      "id": 1,
+      "title": "Interstellar",
+      "year": 2014,
+      "director": "Christopher Nolan",
+      "genre": "Ciencia Ficción",
+      "description": "Un equipo de exploradores viaja a través de un agujero de gusano en el espacio en un intento de asegurar la supervivencia de la humanidad.",
+      "poster": "/images/Intelestelar.jpg"
+    },
+    {
+      "id": 2,
+      "title": "El Padrino",
+      "year": 1972,
+      "director": "Francis Ford Coppola",
+      "genre": "Crimen, Drama",
+      "description": "El patriarca envejecido de una dinastía del crimen organizado transfiere el control de su imperio clandestino a su hijo reacio.",
+      "poster": "/images/Elpadrino.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Memento",
+      "year": 2000,
+      "director": "Christopher Nolan",
+      "genre": "Misterio, Thriller",
+      "description": "Un hombre crea un extraño sistema para ayudarse a recordar cosas; para que pueda cazar al asesino de su esposa sin que su pérdida de memoria a corto plazo sea un obstáculo.",
+      "poster": "/images/Memento.jpg"
+    }
+  ]

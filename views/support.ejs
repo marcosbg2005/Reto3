@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <%- include('partials/head') %>
+  </head>
+  <body>
+    <%- include('partials/header') %>
+
+    <main class="support-body">
+      <div class="support-container">
+        <div class="contact-sidebar">
+            <div class="sidebar-header-block">
+                <h2>Información de contacto</h2>
+                <p class="subtitle">Envía un mensaje para empezar una conversación</p>
+            </div>
+            <div class="contact-info-list">
+              <div class="info-item"><i class="fa-solid fa-phone"></i><span>+34 664 234 123</span></div>
+              <div class="info-item"><i class="fa-solid fa-envelope"></i><span>cesurformacion@gmail.com</span></div>
+              <div class="info-item"><i class="fa-solid fa-location-dot"></i><span>Cesur Málaga este</span></div>
+            </div>
+            <div class="sidebar-social">
+              <div class="social-circle"><i class="fa-brands fa-linkedin-in"></i></div>
+              <div class="social-circle"><i class="fa-brands fa-facebook-f"></i></div>
+              <div class="social-circle"><i class="fa-brands fa-twitter"></i></div>
+            </div>
+        </div>
+
+        <div class="contact-form-section">
+          <form action="/support" method="POST" class="support-form">
+            <div class="form-row">
+              <div class="form-group"><label>First Name</label><input type="text" required></div>
+              <div class="form-group"><label>Last Name</label><input type="text" required></div>
+            </div>
+            <div class="form-row">
+              <div class="form-group"><label>Email</label><input type="email" required></div>
+              <div class="form-group"><label>Numero Telefónico</label><input type="tel" required></div>
+            </div>
+            <div class="form-group radio-section">
+              <label class="radio-title" style="font-weight: 700; margin-bottom: 20px; display:block;">Indica el problema</label>
+              <div class="radio-options">
+                <div class="radio-item"><input type="radio" name="problema" id="prob1" checked><label for="prob1">Problema 1</label></div>
+                <div class="radio-item"><input type="radio" name="problema" id="prob2"><label for="prob2">Problema 2</label></div>
+                <div class="radio-item"><input type="radio" name="problema" id="prob3"><label for="prob3">Problema 3</label></div>
+                <div class="radio-item"><input type="radio" name="problema" id="otro"><label for="otro">Otro</label></div>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Mensaje</label>
+              <input type="text" placeholder="Escribe tu mensaje" class="message-input">
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn-submit-msg">Enviar Mensaje</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </main>
+    </body>
+</html>

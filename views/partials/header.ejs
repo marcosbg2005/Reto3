@@ -1,0 +1,27 @@
+<header class="main-header">
+  <div class="logo-container">
+    <a href="<%= (typeof user !== 'undefined' && user) ? '/iniciado' : '/' %>">
+      <img src="/images/Cinessalsisason.png" alt="Logo Principal" class="logo">
+    </a>
+  </div>
+  
+  <div class="header-title">
+    <h1>Cines LaKpital: Tu universo de películas personal.</h1>
+  </div>
+
+  <% if (typeof isLoginPage !== 'undefined' && isLoginPage) { %>
+    <div style="width: 60px;"></div>
+  <% } else if (typeof user !== 'undefined' && user) { %>
+    <div class="user-profile-section">
+      <div class="user-info-header">
+        <i class="fa-regular fa-user user-icon-large"></i>
+        <span class="user-name-text"><%= user.name %></span>
+      </div>
+      <a href="/logout" class="logout-badge-static">Cerrar Sesión</a>
+    </div>
+  <% } else { %>
+    <div class="auth-buttons">
+      <a href="/login" class="btn-login">Iniciar Sesión</a>
+    </div>
+  <% } %>
+</header>

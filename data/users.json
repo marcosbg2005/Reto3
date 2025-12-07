@@ -1,0 +1,13 @@
+[
+    {
+      "id": 101,
+      "email": "juan@test.com",
+      "password": "1234",
+      "name": "Juan_Antonio666",
+      "copies": [
+        { "movieId": 1, "format": "Blu-ray", "status": "Disponible" },
+        { "movieId": 2, "format": "DVD", "status": "Prestada" },
+        { "movieId": 3, "format": "Digital", "status": "Disponible" }
+      ]
+    }
+  ]

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <%- include('partials/head') %>
+  </head>
+  <body>
+    <%- include('partials/header') %>
+
+    <main class="movie-showcase">
+      <button class="arrow-btn left"><i class="fa-solid fa-arrow-left"></i></button>
+
+      <div class="posters-container">
+        
+        <% movies.forEach(movie => { %>
+            
+            <a href="/copia/<%= movie.id %>" class="poster-link">
+                <div class="poster-card">
+                  <img src="<%= movie.poster %>" alt="<%= movie.title %>">
+                  </div>
+            </a>
+
+        <% }) %>
+
+        <% if (movies.length === 0) { %>
+            <p>No tienes películas en tu colección.</p>
+        <% } %>
+
+      </div>
+
+      <button class="arrow-btn right"><i class="fa-solid fa-arrow-right"></i></button>
+    </main>
+
+    <%- include('partials/footer') %>
+  </body>
+</html>

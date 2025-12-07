@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <%- include('partials/head') %>
+  </head>
+  <body>
+    <%- include('partials/header') %>
+
+    <main class="register-body">
+      <div class="register-container">
+        <h2 class="register-title">Inicio de Sesión</h2>
+        <form action="/login" method="POST" class="register-form">
+  
+          <div class="input-group">
+            <i class="fa-regular fa-user input-icon"></i>
+            <input type="email" name="email" placeholder="Correo electrónico" required>
+          </div>
+        
+          <div class="input-group">
+            <i class="fa-solid fa-lock input-icon"></i>
+            <input type="password" name="password" placeholder="Contraseña" required>
+          </div>
+        
+          <button type="submit" class="btn-next">NEXT</button>
+        
+        </form>
+      </div>
+    </main>
+    </body>
+</html>

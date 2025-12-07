@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <%- include('partials/head') %>
+  </head>
+  <body>
+    <%- include('partials/header') %>
+
+    <main class="movie-showcase">
+      <button class="arrow-btn left"><i class="fa-solid fa-arrow-left"></i></button>
+
+      <div class="posters-container">
+        <div class="poster-card">
+          <img src="/images/Intelestelar.jpg" alt="Interstellar">
+        </div>
+        <div class="poster-card featured">
+          <img src="/images/Elpadrino.jpg" alt="El Padrino">
+        </div>
+        <div class="poster-card">
+          <img src="/images/Memento.jpg" alt="Memento">
+        </div>
+      </div>
+
+      <button class="arrow-btn right"><i class="fa-solid fa-arrow-right"></i></button>
+    </main>
+
+    <%- include('partials/footer') %>
+  </body>
+</html>

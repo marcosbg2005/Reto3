@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <%- include('partials/head') %>
+  </head>
+  <body>
+    <%- include('partials/header') %>
+
+    <main class="detail-layout">
+      
+      <img src="<%= movie.poster %>" alt="<%= movie.title %>" class="detail-poster">
+
+      <div class="detail-info-col">
+        
+        <div class="info-row">
+          <span class="info-label">Título</span>
+          <span class="info-value"><%= movie.title %></span>
+        </div>
+
+        <div class="info-row">
+          <span class="info-label">Director</span>
+          <span class="info-value"><%= movie.director %></span>
+        </div>
+
+        <div class="info-row">
+          <span class="info-label">Año</span>
+          <span class="info-value"><%= movie.year %></span>
+        </div>
+
+        <div class="info-row">
+          <span class="info-label">Género</span>
+          <span class="info-value"><%= movie.genre %></span>
+        </div>
+
+        <div class="info-row" style="border-bottom: 1px solid #000;">
+            <span class="info-label">Descripción</span>
+            </div>
+        <p class="description-block">
+            <%= movie.description %>
+        </p>
+
+        <div class="ratings-container">
+            <div class="rating-badge">
+                <span class="imdb-logo">IMDb</span> 9.2/10
+            </div>
+            <div class="rating-badge">
+                <span class="rt-logo">RT</span> 97%
+            </div>
+            <div class="rating-badge">
+                <span class="fa-logo">FA</span> 9.0/10
+            </div>
+        </div>
+      </div>
+
+      <div class="detail-copy-col">
+        
+        <div class="copy-header-btn">
+            DETALLES DE MI COPIA
+        </div>
+
+        <div class="copy-row">
+            <span>Soporte</span>
+            <span><%= copy.format %></span>
+        </div>
+
+        <div class="copy-row">
+            <span>Estado</span>
+            <span><%= copy.status %></span>
+        </div>
+
+        <div class="copy-actions">
+            <button class="btn-action edit">Editar</button>
+            <button class="btn-action delete">Eliminar</button>
+        </div>
+
+      </div>
+
+    </main>
+
+    <%- include('partials/footer') %>
+  </body>
+</html>
